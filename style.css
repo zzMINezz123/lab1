@@ -1,0 +1,57 @@
+:root{
+  font-family:system-ui
+}
+body{
+  margin:0;
+  background:#f7fafc;
+  color:#0f172a
+}
+header{
+  background:#0ea5a4;
+  color:white;
+  padding:12px 16px;
+  display:flex;
+  gap:8px;
+  align-items:center}
+nav{
+  margin-left:16px
+}
+nav button{
+  background:transparent;
+  border:1px solid rgba(255,255,255,0.3);
+  color:white;
+  padding:8px;
+  border-radius:8px;
+  cursor:pointer
+}
+main{
+  padding:20px
+}
+section{
+  display:none
+}
+section.active{
+  display:block
+}
+.card{
+  background:white;
+  border-radius:8px;
+  padding:16px;
+  box-shadow:0 6px 18px rgba(0,0,0,0.05)
+}
+input{
+  width:100%;
+  padding:8px;
+  margin-top:4px;
+  border:1px solid #ccc;
+  border-radius:6px
+}
+button.action{
+  margin-top:8px;
+  padding:8px 12px;
+  background:#0284c7;
+  color:white;
+  border:none;
+  border-radius:8px;
+  cursor:pointer
+}

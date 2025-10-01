@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Документ</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>Множини — інтерактив</h1>
+<nav>
+<button data-target="home">Головна</button>
+<button data-target="task1">Завдання 1</button>
+<button data-target="task2">Завдання 2</button>
+<button data-target="task3">Завдання 3</button>
+<button data-target="task4">Завдання 4</button>
+</nav>
+</header>
+<main>
+<section id="home" class="active card">
+<h2>Вітаю 👋</h2>
+</section>
+
+
+
+<section id="task1" class="card">
+<h2>Завдання 1 — Рівність множин / Підмножина</h2>
+<label>Множина A (через кому):</label>
+<input id="t1a" type="text" placeholder="a,b,c" />
+<label>Множина B (через кому):</label>
+<input id="t1b" type="text" placeholder="b,c,a" />
+<button class="action" onclick="runTask1()">Виконати</button>
+<p id="res1"></p>
+</section>
+
+
+
+<section id="task2" class="card">
+<h2>Завдання 2 — Усі підмножини</h2>
+<label>Множина (через кому):</label>
+<input id="t2a" type="text" placeholder="1,2,3" />
+<button class="action" onclick="runTask2()">Згенерувати підмножини</button>
+<p id="res2"></p>
+</section>
+
+
+
+<section id="task3" class="card">
+<h2>Завдання 3 — Декартові добутки</h2>
+<label>Множина A:</label>
+<input id="t3a" type="text" placeholder="x,y" />
+<label>Множина B:</label>
+<input id="t3b" type="text" placeholder="1,2,3" />
+<button class="action" onclick="runTask3()">Побудувати добутки</button>
+<p id="res3"></p>
+</section>
+
+
+
+<section id="task4" class="card">
+<h2>Завдання 4 — Графічні операції</h2>
+<label>Множина A:</label>
+<input id="t4a" type="text" placeholder="a,b,c" />
+<label>Множина B:</label>
+<input id="t4b" type="text" placeholder="b,c,d" />
+
+
+<div style="margin-top:10px">
+<button class="action" onclick="showVenn('union')">A ∪ B</button>
+<button class="action" onclick="showVenn('inter')">A ∩ B</button>
+<button class="action" onclick="showVenn('diff')">A \ B</button>
+<button class="action" onclick="showVenn('sym')">A ⊕ B</button>
+</div>
+
+
+<svg id="vennSvg" width="420" height="220" viewBox="0 0 420 220">
+<g><circle cx="150" cy="110" r="80" fill="#93c5fd55" stroke="#3b82f6" stroke-width="2"/></g>
+<g><circle cx="270" cy="110" r="80" fill="#bbf7d055" stroke="#10b981" stroke-width="2"/></g>
+<g id="highlights"></g>
+</svg>
+
+
+<p id="res4"></p>
+</section>
+</main>
+<script src="script.js"></script>
+</html>
